@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Chidinma Afogu 👋
 
-<!--
-**chidinmaafogu/chidinmaafogu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Java / Spring Boot Engineer focused on building secure, reliable backend systems
+in FinTech and enterprise environments.
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend:** Java 8–21 · Spring Boot 3 · Spring Framework 6 · Spring Security · Spring Batch · Spring Integration · Maven  
+**Databases:** PostgreSQL · MongoDB · MySQL · MSSQL · Flyway  
+**Messaging:** Apache Kafka · RabbitMQ · Dead-letter queues · Idempotency patterns  
+**Frontend:** Angular · TypeScript  
+**DevOps:** Docker · Kubernetes · Git · GitHub Actions · Jenkins · AWS EC2  
+**Observability:** Grafana · Structured logging  
+
+## 💼 What I Work On
+
+Most of my engineering work lives in private organisation repositories — including
+transaction management services, ISO8583 payment flows, POS integrations, and
+cross-business enterprise backend systems.
+
+I'm happy to walk through architecture decisions, system design, and implementation
+detail in conversation — just reach out.
+
+## 📌 Currently Learning
+
+- 🤖 Spring AI — AI-enabled backend services
+- ☸️ Kubernetes (Andela) — container orchestration and cluster management
+
+## 📫 Get In Touch
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/chidinmaafogu)
+- 📧 chidinmaafogu@gmail.com
