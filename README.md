@@ -28,5 +28,5 @@ detail in conversation — just reach out.
 
 ## 📫 Get In Touch
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/chidinmaafogu)
+- 💼 [LinkedIn](https://www.linkedin.com/in/chidinma-afogu)
 - 📧 chidinmaafogu@gmail.com
